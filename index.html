@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Saffron Table | Premium Indian & Multi-Cuisine Fine Dine</title>
+    <meta name="description" content="Experience a sensory journey of authentic Indian and premium global flavors at The Saffron Table. Reserve your table or order online for a gourmet dining experience.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation Bar -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="gold-text">Saffron</span>Table
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#ambiance" class="nav-link">Ambiance</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-trigger" id="cartTrigger" aria-label="Open Shopping Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                
+                <a href="#reservation" class="btn btn-gold btn-header-reserve">Book a Table</a>
+                
+                <button class="hamburger-menu" id="hamburgerMenu" aria-label="Toggle Navigation Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-background-carousel">
+            <!-- Carousel of stunning high-quality dining settings -->
+            <div class="carousel-slide active" style="background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200')"></div>
+        </div>
+        
+        <div class="container hero-content scroll-reveal">
+            <span class="hero-subtitle">A Symphony of Flavors, An Aura of Elegance</span>
+            <h1 class="hero-title">Experience Premium <span class="gold-text">Fine Dining</span></h1>
+            <p class="hero-description">Welcome to The Saffron Table, where traditional heritage meets contemporary culinary art. Embark on a sensory journey curated by our master chefs using hand-picked spices and organic ingredients.</p>
+            <div class="hero-actions-container">
+                <a href="#menu" class="btn btn-gold">View Menu</a>
+                <a href="#reservation" class="btn btn-outline">Book a Table</a>
+            </div>
+            
+            <div class="hero-features">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <div>
+                        <h4>Gourmet Quality</h4>
+                        <p>Artisanal Ingredients</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <div>
+                        <h4>Exquisite Ambiance</h4>
+                        <p>Memorable Experience</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    </div>
+                    <div>
+                        <h4>Hygienic Kitchen</h4>
+                        <p>5-Star Safety Standards</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-down">
+            <a href="#about" aria-label="Scroll Down">
+                <span></span>
+                <span></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Offers Banner Section -->
+    <section class="offers-section">
+        <div class="container">
+            <div class="offers-wrapper scroll-reveal">
+                <div class="offer-badge">Limited Time Offer</div>
+                <div class="offer-details">
+                    <h3>Indulge in Elegance: Save <span class="gold-text">20%</span> on Online Food Orders</h3>
+                    <p>Use code <strong class="promo-code" onclick="copyPromoCode('SAFFRON20')">SAFFRON20</strong> during online checkout. Applicable on all gourmet dishes.</p>
+                </div>
+                <button class="btn btn-gold btn-sm" onclick="copyPromoCode('SAFFRON20')">Copy Code</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images scroll-reveal">
+                    <div class="main-image-container">
+                        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=800" alt="Chef preparing food" class="about-img-main">
+                        <div class="experience-badge">
+                            <span class="years">15+</span>
+                            <span class="text">Years of Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-content scroll-reveal">
+                    <span class="section-subtitle">Our Heritage & Passion</span>
+                    <h2 class="section-title">A Legacy of Culinary Art & Ambiance</h2>
+                    <p class="lead-text">Established with a vision to redefine fine dining, The Saffron Table is a celebration of spices, aromas, and visual aesthetics.</p>
+                    <p>We source only organic, farm-fresh ingredients and combine them with age-old secret recipes handed down through generations. From smoky charcoal tandoors to slow-simmered regional stews and continental culinary fusions, every plate tells a story of meticulous curation.</p>
+                    
+                    <div class="chef-highlight">
+                        <div class="chef-avatar">
+                            <div class="avatar-circle">Chef</div>
+                        </div>
+                        <div class="chef-quote">
+                            <p>"Food is not just sustenance; it's a sensory experience, a bridge between hearts, and a creative expression of culture."</p>
+                            <h5>— Chef Ranveer Sen, Head Culinary Artist</h5>
+                        </div>
+                    </div>
+
+                    <div class="specialties-list">
+                        <div class="specialty-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#cda45e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Handcrafted Spice Blends</span>
+                        </div>
+                        <div class="specialty-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#cda45e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Local & Sustainable Sourcing</span>
+                        </div>
+                        <div class="specialty-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#cda45e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            <span>Luxurious Dining & Impeccable Service</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu / Food Details Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="text-center scroll-reveal">
+                <span class="section-subtitle">Exquisite Creations</span>
+                <h2 class="section-title">The Culinary Canvas</h2>
+                <p class="section-desc">Browse through our handpicked delicacies. Use filters to explore multiple cuisines or search for your favorite comfort dishes.</p>
+            </div>
+            
+            <!-- Menu Control panel: Search & Categories -->
+            <div class="menu-controls scroll-reveal">
+                <div class="search-box">
+                    <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <input type="text" id="menuSearch" placeholder="Search dishes (e.g., Biryani, Paneer, Lava Cake...)" aria-label="Search food menu">
+                </div>
+                
+                <div class="category-tabs" id="categoryTabs">
+                    <button class="tab-btn active" data-category="all">All Dishes</button>
+                    <button class="tab-btn" data-category="starters">Starters</button>
+                    <button class="tab-btn" data-category="main-course">Main Course</button>
+                    <button class="tab-btn" data-category="regional">Indian regional</button>
+                    <button class="tab-btn" data-category="continental">Continental</button>
+                    <button class="tab-btn" data-category="fast-food">Fast Food</button>
+                    <button class="tab-btn" data-category="desserts">Desserts</button>
+                    <button class="tab-btn" data-category="beverages">Beverages</button>
+                </div>
+            </div>
+
+            <!-- Food Cards Grid -->
+            <div class="menu-grid scroll-reveal" id="menuGrid">
+                <!-- Food items will be loaded dynamically by app.js -->
+                <div class="menu-loading">Loading the finest dishes...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurant Ambiance Section -->
+    <section id="ambiance" class="ambiance-section">
+        <div class="container">
+            <div class="text-center scroll-reveal">
+                <span class="section-subtitle">Exquisite Spaces</span>
+                <h2 class="section-title">Indulge in Our Spaces</h2>
+                <p class="section-desc">Experience a relaxing dining environment with comfortable seating, elegant interiors, and a memorable food journey.</p>
+            </div>
+
+            <div class="ambiance-grid">
+                <div class="ambiance-card scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800" alt="Main Dining Hall" class="ambiance-img">
+                    <div class="ambiance-overlay">
+                        <h3>Grand Dining Hall</h3>
+                        <p>Warm ambient lighting, leather upholstered booths, and acoustic paneling for an intimate conversational vibe.</p>
+                    </div>
+                </div>
+                
+                <div class="ambiance-card scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?q=80&w=800" alt="Outdoor dining" class="ambiance-img">
+                    <div class="ambiance-overlay">
+                        <h3>Garden Terrace</h3>
+                        <p>Charming open-air seating illuminated by fairy lights, perfect for breezy evening dinners and cocktails.</p>
+                    </div>
+                </div>
+                
+                <div class="ambiance-card scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800" alt="Private Dining Room" class="ambiance-img">
+                    <div class="ambiance-overlay">
+                        <h3>Imperial Suite</h3>
+                        <p>Dedicated VIP area designed for large families, corporate meets, or private celebrations with personal server hosts.</p>
+                    </div>
+                </div>
+
+                <div class="ambiance-card scroll-reveal">
+                    <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=800" alt="Bar & Lounge area" class="ambiance-img">
+                    <div class="ambiance-overlay">
+                        <h3>The Saffron Bar</h3>
+                        <p>Enjoy our premium selection of mocktails, craft cocktails, and visual mixology in a luxury marble lounge setting.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="text-center scroll-reveal">
+                <span class="section-subtitle">Visual Delights</span>
+                <h2 class="section-title">Capturing Memories</h2>
+                <p class="section-desc">Glimpses of artisanal cooking, visual dining tables, happy families, and plates loaded with love.</p>
+            </div>
+            
+            <div class="gallery-grid scroll-reveal">
+                <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1633945274405-b6c8069047b0?q=80&w=800', 'Succulent Chicken Biryani cooked in clay pot')">
+                    <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?q=80&w=400" alt="Chicken Biryani" class="gallery-img">
+                    <div class="gallery-hover-overlay">
+                        <span class="zoom-icon">+</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800', 'Grand Table Setups under Chandelier Glow')">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=400" alt="Restaurant Interior" class="gallery-img">
+                    <div class="gallery-hover-overlay">
+                        <span class="zoom-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=800', 'Chef plating the fresh signature dish')">
+                    <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=400" alt="Chef Prep" class="gallery-img">
+                    <div class="gallery-hover-overlay">
+                        <span class="zoom-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800', 'A quiet, romantic candlelight dinner arrangement')">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=400" alt="Ambiance seating" class="gallery-img">
+                    <div class="gallery-hover-overlay">
+                        <span class="zoom-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=800', 'Artisanal Warm Chocolate Lava Cake plating')">
+                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=400" alt="Dessert Plating" class="gallery-img">
+                    <div class="gallery-hover-overlay">
+                        <span class="zoom-icon">+</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?q=80&w=800', 'Outdoor garden terrace during a lively evening celebration')">
+                    <img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?q=80&w=400" alt="Dining experience" class="gallery-img">
+                    <div class="gallery-hover-overlay">
+                        <span class="zoom-icon">+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <div class="reviews-grid">
+                <div class="reviews-display-area scroll-reveal">
+                    <span class="section-subtitle">Guest Testimonials</span>
+                    <h2 class="section-title">What Our Patrons Say</h2>
+                    
+                    <div class="reviews-carousel-wrapper">
+                        <div class="reviews-carousel" id="reviewsCarousel">
+                            <!-- Dynamic review cards will be loaded or appended here -->
+                        </div>
+                        <div class="carousel-nav-buttons">
+                            <button class="nav-arrow prev" id="prevReview" aria-label="Previous Review">&larr;</button>
+                            <button class="nav-arrow next" id="nextReview" aria-label="Next Review">&rarr;</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reviews-form-area scroll-reveal">
+                    <div class="form-container">
+                        <h3>Share Your Dining Journey</h3>
+                        <p>We value your experiences. Submit a review and tell us about your food taste and ambiance rating.</p>
+                        
+                        <form id="addReviewForm" class="review-form">
+                            <div class="form-group">
+                                <label for="reviewerName">Your Name</label>
+                                <input type="text" id="reviewerName" required placeholder="John Doe">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Your Rating</label>
+                                <div class="rating-stars-input" id="ratingStarsInput">
+                                    <span data-val="1">&#9733;</span>
+                                    <span data-val="2">&#9733;</span>
+                                    <span data-val="3">&#9733;</span>
+                                    <span data-val="4">&#9733;</span>
+                                    <span data-val="5" class="active">&#9733;</span>
+                                </div>
+                                <input type="hidden" id="reviewRatingVal" value="5">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reviewText">Review Comments</label>
+                                <textarea id="reviewText" required rows="3" placeholder="Tell us about the flavors, presentation, and service..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-gold btn-full">Post Review</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation-section">
+        <div class="container">
+            <div class="reservation-box scroll-reveal">
+                <div class="reservation-info">
+                    <span class="section-subtitle">Secure Your Experience</span>
+                    <h2 class="section-title">Reserve a Table</h2>
+                    <p class="info-p">Avoid long queues and secure your favorite spot at The Saffron Table. Whether it's a romantic dinner date, a cozy family celebration, or an outdoor sunset meal, we have curated sections to fit your desires.</p>
+                    
+                    <div class="contact-highlights">
+                        <div class="hl-item">
+                            <div class="hl-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <h5>Direct Reservation Hotline</h5>
+                                <p>+91 44 2468 9753</p>
+                            </div>
+                        </div>
+                        <div class="hl-item">
+                            <div class="hl-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                            </div>
+                            <div>
+                                <h5>Opening Hours</h5>
+                                <p>Mon - Sun: 11:30 AM - 11:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reservation-form-container">
+                    <form id="tableBookingForm" class="booking-form">
+                        <div class="form-row">
+                            <div class="form-group col-6">
+                                <label for="bookName">Full Name</label>
+                                <input type="text" id="bookName" required placeholder="Your Name">
+                            </div>
+                            <div class="form-group col-6">
+                                <label for="bookPhone">Phone Number</label>
+                                <input type="tel" id="bookPhone" required placeholder="Your Phone (10 digits)">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group col-6">
+                                <label for="bookEmail">Email Address</label>
+                                <input type="email" id="bookEmail" required placeholder="email@example.com">
+                            </div>
+                            <div class="form-group col-6">
+                                <label for="bookGuests">Number of Guests</label>
+                                <select id="bookGuests" required>
+                                    <option value="1">1 Person</option>
+                                    <option value="2" selected>2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5 People</option>
+                                    <option value="6">6 People</option>
+                                    <option value="8">8+ People (Group)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group col-6">
+                                <label for="bookDate">Date</label>
+                                <input type="date" id="bookDate" required>
+                            </div>
+                            <div class="form-group col-6">
+                                <label for="bookTime">Time Slot</label>
+                                <select id="bookTime" required>
+                                    <option value="" disabled selected>Select Time</option>
+                                    <option value="12:00 PM">Lunch: 12:00 PM</option>
+                                    <option value="1:00 PM">Lunch: 01:00 PM</option>
+                                    <option value="2:00 PM">Lunch: 02:00 PM</option>
+                                    <option value="3:00 PM">Lunch: 03:00 PM</option>
+                                    <option value="7:00 PM">Dinner: 07:00 PM</option>
+                                    <option value="8:00 PM">Dinner: 08:00 PM</option>
+                                    <option value="9:00 PM">Dinner: 09:00 PM</option>
+                                    <option value="10:00 PM">Dinner: 10:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group col-12">
+                                <label for="bookPreference">Seating Arrangement Preference</label>
+                                <select id="bookPreference">
+                                    <option value="No Preference">No Seating Preference (Any available)</option>
+                                    <option value="Grand Dining Hall">Grand Dining Hall (Indoor elegance)</option>
+                                    <option value="Garden Terrace">Garden Terrace (Outdoor ambient)</option>
+                                    <option value="Imperial VIP Suite">Imperial VIP Suite (Quiet luxury)</option>
+                                    <option value="The Saffron Bar Lounge">Saffron Lounge (Cocktail high-chairs)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group col-12">
+                            <label for="bookMessage">Special Requests (Optional)</label>
+                            <textarea id="bookMessage" rows="2" placeholder="Let us know if you need high chairs for kids, wheel-chair access, or are celebrating an anniversary/birthday..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold btn-full">Submit Table Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-details scroll-reveal">
+                    <span class="section-subtitle">Find & Connect</span>
+                    <h2 class="section-title">Location & Contact</h2>
+                    
+                    <div class="details-list">
+                        <div class="details-item">
+                            <div class="details-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <h5>Address</h5>
+                                <p>123, MG Road, Chennai, Tamil Nadu, 600001, India</p>
+                            </div>
+                        </div>
+                        
+                        <div class="details-item">
+                            <div class="details-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div>
+                                <h5>Email Inquiry</h5>
+                                <p>reservations@saffrontable.com</p>
+                            </div>
+                        </div>
+
+                        <div class="details-item">
+                            <div class="details-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <h5>Call to Order / Inquire</h5>
+                                <p>+91 44 2468 9753, +91 44 2468 9754</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-connect">
+                        <h5>Connect With Us</h5>
+                        <div class="social-links">
+                            <a href="#" class="social-btn" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                            </a>
+                            <a href="#" class="social-btn" aria-label="Instagram">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            </a>
+                            <a href="#" class="social-btn" aria-label="Twitter">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                            </a>
+                            <a href="#" class="social-btn" aria-label="TripAdvisor">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Styled Map Container -->
+                <div class="contact-map-container scroll-reveal">
+                    <div class="map-inner">
+                        <!-- Premium Styled Iframe to fit our luxurious gold-black aesthetic -->
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.291775836476!2d80.2796245!3d13.0805177!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5266014e7a77e5%3A0xe1db091001e74f0!2sMG%20Road%2C%20Chennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; filter: grayscale(1) invert(0.9) contrast(1.2);" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="The Saffron Table Map Location">
+                        </iframe>
+                        <div class="map-tag">
+                            <span class="gold-text">The Saffron Table</span>
+                            <small>MG Road, Chennai</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col col-brand">
+                <a href="#" class="logo footer-logo">
+                    <span class="gold-text">Saffron</span>Table
+                </a>
+                <p class="brand-desc">Offering a refined dining environment and hand-curated traditional ingredients, bringing the rich history of culinary perfection right to your plates.</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Our Kitchen</a></li>
+                    <li><a href="#menu">Gourmet Menu</a></li>
+                    <li><a href="#ambiance">Spaces & Ambiance</a></li>
+                    <li><a href="#reservation">Book a Table</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Opening Times</h4>
+                <p class="time-p"><strong>Weekdays:</strong> 11:30 AM – 11:00 PM</p>
+                <p class="time-p"><strong>Weekends:</strong> 11:30 AM – 11:30 PM</p>
+                <p class="time-p alert-time">Kitchen closes daily at 10:30 PM</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p class="newsletter-p">Subscribe to our newsletter for exclusive recipes, dining experiences, and seasonal discounts.</p>
+                <form class="newsletter-form" id="newsletterForm" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+                    <input type="email" placeholder="Your Email Address" required aria-label="Newsletter email">
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 The Saffron Table. All rights reserved.</p>
+                <p>Designed with Passion & Elegance.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Drawer (Sliding Sidebar) -->
+    <div class="cart-drawer-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-header">
+            <h3>Gourmet Basket</h3>
+            <button class="cart-close" id="cartClose" aria-label="Close Shopping Cart">&times;</button>
+        </div>
+        
+        <div class="cart-items-container" id="cartItemsContainer">
+            <!-- Dynamic Cart Items loaded by JS -->
+            <div class="empty-cart-msg">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <p>Your culinary basket is empty.</p>
+                <a href="#menu" class="btn btn-gold btn-sm" id="cartStartShopping">Start Adding Dishes</a>
+            </div>
+        </div>
+
+        <div class="cart-drawer-footer" id="cartDrawerFooter">
+            <!-- Coupon Code Section -->
+            <div class="coupon-section">
+                <input type="text" id="couponInput" placeholder="Enter coupon code (e.g. SAFFRON20)">
+                <button id="applyCouponBtn" class="btn btn-outline btn-sm">Apply</button>
+            </div>
+            <div class="coupon-alert" id="couponAlert"></div>
+
+            <div class="cart-summary">
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">₹0</span>
+                </div>
+                <div class="summary-line discount-line" id="discountLine" style="display: none;">
+                    <span>Discount (<span id="discountName"></span>)</span>
+                    <span class="gold-text" id="cartDiscount">-₹0</span>
+                </div>
+                <div class="summary-line total-line">
+                    <span>Grand Total</span>
+                    <span id="cartGrandTotal">₹0</span>
+                </div>
+            </div>
+            
+            <button class="btn btn-gold btn-full" id="checkoutBtn">Place Online Order</button>
+        </div>
+    </div>
+
+    <!-- Table Booking Success Modal -->
+    <div class="modal-overlay" id="bookingModalOverlay">
+        <div class="modal-container">
+            <button class="modal-close" id="bookingModalClose">&times;</button>
+            <div class="modal-content text-center">
+                <div class="success-icon">&#10003;</div>
+                <h3 class="gold-text">Table Reserved Successfully!</h3>
+                <p>Thank you for choosing The Saffron Table. We have reserved your preferred dining spot.</p>
+                
+                <div class="booking-receipt" id="bookingReceipt">
+                    <!-- Loaded dynamically via JS -->
+                </div>
+                
+                <p class="modal-note">A confirmation ticket along with map coordinates has been sent to your email. We look forward to serving you!</p>
+                <button class="btn btn-gold btn-sm" id="closeBookingSuccessBtn">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Order Success Modal -->
+    <div class="modal-overlay" id="checkoutModalOverlay">
+        <div class="modal-container">
+            <button class="modal-close" id="checkoutModalClose">&times;</button>
+            <div class="modal-content text-center">
+                <div class="success-icon">&#128717;</div>
+                <h3 class="gold-text">Order Placed Successfully!</h3>
+                <p>Your culinary journey is underway. Our kitchen crew is preparing your selected gourmet dishes.</p>
+                
+                <div class="order-receipt" id="orderReceipt">
+                    <!-- Loaded dynamically via JS -->
+                </div>
+                
+                <p class="modal-note">Estimated preparation & delivery time is <strong>30-45 minutes</strong>. Order status will be updated on your registered phone.</p>
+                <button class="btn btn-gold btn-sm" id="closeCheckoutSuccessBtn">Awesome</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Lightbox Modal -->
+    <div class="modal-overlay lightbox-overlay" id="lightboxOverlay" onclick="closeLightbox(null)">
+        <div class="lightbox-container" onclick="event.stopPropagation()">
+            <button class="lightbox-close" onclick="closeLightbox(null)">&times;</button>
+            <img src="" id="lightboxImg" alt="Lightbox Preview">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollTopBtn" aria-label="Scroll to top">&#8593;</button>
+
+    <!-- JS Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
